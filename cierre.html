@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cierre del pedido | Legacy Shopping</title>
+<meta name="description" content="Confirma tu pedido de demostración en tres pasos.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cierre del pedido | Legacy Shopping">
+<meta property="og:description" content="Confirma tu pedido de demostración en tres pasos.">
+<meta property="og:locale" content="es_MX">
+<meta name="theme-color" content="#0d3b66">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<a class="skip" href="#principal">Ir al contenido</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="./">Legacy Shopping</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" id="menuBtn">Menú</button>
+    <nav id="menu" aria-label="Principal">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="uniformes.html">Uniformes</a>
+      <a href="playeras.html">Playeras</a>
+      <a href="sudaderas-y-chamarras.html">Sudaderas</a>
+      <a href="balones.html">Balones</a>
+      <a href="comunidad.html">Comunidad</a>
+      <a href="carrito.html" class="cart-link">Carrito <span id="cartCount" class="badge">0</span></a>
+    </nav>
+  </div>
+</header>
+<main id="principal">
+<section class="wrap">
+  <h1>Cierre del pedido</h1>
+  <p class="sim-note">Demostración: el pago, el envío y la confirmación son simulados. No se cobra dinero ni se guardan datos de tarjeta.</p>
+  <div class="cogrid">
+  <div>
+  <ol class="steps" aria-label="Pasos del pago"><li id="st1" class="on">1 Contacto</li><li id="st2">2 Envío</li><li id="st3">3 Pago</li></ol>
+  <form id="checkout" novalidate>
+    <section id="paso1">
+      <h2>Contacto</h2>
+      <label for="nombre">Nombre</label><input id="nombre" autocomplete="off" required>
+      <p class="err" id="errNombre" role="alert"></p>
+      <label for="correo">Correo electrónico</label><input id="correo" type="email" autocomplete="off" required>
+      <p class="err" id="errCorreo" role="alert"></p>
+      <button class="btn" type="button" id="next1">Continuar</button>
+    </section>
+    <section id="paso2" hidden>
+      <h2>Envío</h2>
+      <label for="cp">Código postal</label><input id="cp" inputmode="numeric" maxlength="5" autocomplete="off">
+      <p class="err" id="errCp" role="alert"></p>
+      <p>Método: <strong id="envioTxt"></strong></p>
+      <button class="btn" type="button" id="next2">Continuar al pago</button>
+      <button class="btn sec" type="button" data-back="1">Atrás</button>
+    </section>
+    <section id="paso3" hidden>
+      <h2>Pago de demostración</h2>
+      <label for="tarjeta">Número de tarjeta de prueba</label><input id="tarjeta" inputmode="numeric" autocomplete="off">
+      <p class="legend">Escribe 4242 4242 4242 4242 para simular un pago aprobado; cualquier otro número simula un rechazo. No escribas una tarjeta real.</p>
+      <button class="btn ok" type="button" id="pay">Pagar (simulado)</button>
+      <button class="btn sec" type="button" data-back="2">Atrás</button>
+    </section>
+  </form>
+  <div id="result" role="status" aria-live="polite"></div>
+  </div>
+  <aside class="summary" id="coSummary" aria-label="Resumen del pedido"></aside>
+  </div>
+</section></main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Legacy Shopping</strong> · Aguascalientes, México · Proyecto escolar del Taller de Proyecto Social Integrador.</p>
+    <p>Tienda de demostración: el pago, el envío, las existencias y la aportación a la comunidad son simulados. No se cobra dinero ni se guardan datos de tarjeta.</p>
+    <p><a href="catalogo.html">Catálogo</a> · <a href="uniformes.html">Uniformes</a> · <a href="playeras.html">Playeras</a> · <a href="sudaderas-y-chamarras.html">Sudaderas y chamarras</a> · <a href="balones.html">Balones</a> · <a href="comunidad.html">Comunidad</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
